@@ -7,18 +7,12 @@ I build web apps and websites.
 
 ---
 
-## 👩‍💻 About me
-
-I'm a full-stack developer who takes projects from idea to launch: designing the database, building the backend and APIs, and creating the screens people actually use. I work mainly with **Laravel** and **Vue**, and I also build and look after **WordPress** websites for businesses.
-
-I like building practical systems for real organizations — from a financial accounts system for a money-exchange office, to a donation platform that helps cancer patients get treatment, to an online exam platform with automatic grading. Most of my work is bilingual, with full **Arabic (RTL)** support, so every interface feels natural to the people using it.
-
-**What I do**
+## 💡 What I do
 
 - 🧩 **Web applications** — admin dashboards, management systems and customer portals, built end to end
 - 🔌 **APIs & integrations** — REST APIs, online payment gateways, PDF reports and real-time updates
-- 🌐 **WordPress websites** — building, customizing and maintaining sites for businesses
-- 🌍 **Arabic & English interfaces** — right-to-left layouts done properly, not as an afterthought
+- 🛒 **WordPress websites** — business sites and online stores with WooCommerce and Elementor, built, customized and maintained
+- 🗄️ **Databases** — designing MySQL databases that keep data accurate, with reports and dashboards on top
 
 ---
 
@@ -30,7 +24,7 @@ I like building practical systems for real organizations — from a financial ac
 <td align="center" valign="top" width="50%"><b>Frontend</b><br/><br/><img src="https://skillicons.dev/icons?i=js,vue,html,css" alt="JavaScript, Vue, HTML, CSS" /><br/><img src="https://skillicons.dev/icons?i=bootstrap,tailwind,vite" alt="Bootstrap, Tailwind, Vite" /></td>
 </tr>
 <tr>
-<td align="center" valign="top"><b>Websites</b><br/><br/><img src="https://skillicons.dev/icons?i=wordpress" alt="WordPress" /></td>
+<td align="center" valign="top"><b>Websites</b><br/><br/><img src="https://skillicons.dev/icons?i=wordpress" alt="WordPress" /><br/><br/><img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce"> <img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white" alt="Elementor"></td>
 <td align="center" valign="top"><b>Tools</b><br/><br/><img src="https://skillicons.dev/icons?i=git,github,postman,vscode" alt="Git, GitHub, Postman, VS Code" /></td>
 </tr>
 </table>
@@ -39,9 +33,7 @@ I like building practical systems for real organizations — from a financial ac
   <img src="https://img.shields.io/badge/REST_APIs-374151?style=flat-square" alt="REST APIs">
   <img src="https://img.shields.io/badge/Payment_integration-374151?style=flat-square" alt="Payment integration">
   <img src="https://img.shields.io/badge/PDF_generation-374151?style=flat-square" alt="PDF generation">
-  <img src="https://img.shields.io/badge/Real--time_(Pusher)-374151?style=flat-square" alt="Real-time (Pusher)">
-  <img src="https://img.shields.io/badge/Arabic_RTL_interfaces-374151?style=flat-square" alt="Arabic RTL interfaces">
-</p>
+  <img src="https://img.shields.io/badge/Real--time_(Pusher)-374151?style=flat-square" alt="Real-time (Pusher)"></p>
 
 ---
 
