@@ -24,7 +24,7 @@ I build web apps and websites.
 <td align="center" valign="top" width="50%"><b>Frontend</b><br/><br/><img src="https://skillicons.dev/icons?i=js,vue,html,css" alt="JavaScript, Vue, HTML, CSS" /><br/><img src="https://skillicons.dev/icons?i=bootstrap,tailwind,vite" alt="Bootstrap, Tailwind, Vite" /></td>
 </tr>
 <tr>
-<td align="center" valign="top"><b>Websites</b><br/><br/><img src="https://skillicons.dev/icons?i=wordpress" alt="WordPress" /><br/><br/><img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce"> <img src="https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white" alt="Elementor"></td>
+<td align="center" valign="top"><b>Websites</b><br/><br/><img src="https://skillicons.dev/icons?i=wordpress" alt="WordPress" /> <img src="icons/woocommerce.svg" width="48" alt="WooCommerce" /> <img src="icons/elementor.svg" width="48" alt="Elementor" /></td>
 <td align="center" valign="top"><b>Tools</b><br/><br/><img src="https://skillicons.dev/icons?i=git,github,postman,vscode" alt="Git, GitHub, Postman, VS Code" /></td>
 </tr>
 </table>
